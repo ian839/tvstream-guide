@@ -2,23 +2,23 @@
  "feeds": {
   "events/appletv.json": {
    "count": 10,
-   "updated_at": "2026-12-10T20:55:49.957888+00:00"
+   "updated_at": "2026-12-10T21:01:07.565073+00:00"
   },
   "events/disneyplus.json": {
    "count": 1,
-   "updated_at": "2026-12-10T20:55:52.800606+00:00"
+   "updated_at": "2026-12-10T21:01:08.834449+00:00"
   },
   "events/espn.json": {
    "count": 3,
-   "updated_at": "2026-12-10T20:55:54.620846+00:00"
+   "updated_at": "2026-12-10T21:01:10.598335+00:00"
   },
   "events/fox.json": {
-   "count": 19,
-   "updated_at": "2026-12-10T20:55:55.575627+00:00"
+   "count": 18,
+   "updated_at": "2026-12-10T21:01:13.703606+00:00"
   },
   "events/max.json": {
    "count": 32,
-   "updated_at": "2026-12-10T20:55:50.276100+00:00"
+   "updated_at": "2026-12-10T21:01:08.169609+00:00"
   },
   "events/nowtv.json": {
    "count": 0,
@@ -30,40 +30,40 @@
   },
   "events/primevideo.json": {
    "count": 0,
-   "updated_at": "2026-12-10T20:55:49.824358+00:00"
+   "updated_at": "2026-12-10T21:01:07.414211+00:00"
   },
   "events/skyshow.json": {
    "count": 118,
-   "updated_at": "2026-12-10T20:55:48.771062+00:00"
+   "updated_at": "2026-12-10T21:01:06.496713+00:00"
   },
   "events/tod.json": {
    "count": 6,
-   "updated_at": "2026-12-10T20:55:47.628097+00:00"
+   "updated_at": "2026-12-10T21:01:05.377151+00:00"
   },
   "events/usanetwork.json": {
    "count": 1,
-   "updated_at": "2026-12-10T20:55:53.782372+00:00"
+   "updated_at": "2026-12-10T21:01:09.688183+00:00"
   },
   "fixtures/broadcasters.json": {
    "count": 797,
-   "updated_at": "2026-12-10T20:56:01.182161+00:00"
+   "updated_at": "2026-12-10T21:01:23.055359+00:00"
   },
   "hub_guide/espn_channel_guide.json": {
    "count": null,
-   "updated_at": "2026-12-10T20:55:56.543674+00:00"
+   "updated_at": "2026-12-10T21:01:16.931322+00:00"
   },
   "hub_guide/espn_channel_now.json": {
    "count": null,
-   "updated_at": "2026-12-10T20:55:56.812712+00:00"
+   "updated_at": "2026-12-10T21:01:21.260539+00:00"
   },
   "hub_guide/fox_channel_guide.json": {
    "count": null,
-   "updated_at": "2026-12-10T20:55:56.547693+00:00"
+   "updated_at": "2026-12-10T21:01:18.667256+00:00"
   },
   "hub_guide/nowtv_uhd_guide.json": {
    "count": null,
    "updated_at": "2026-12-10T20:35:08.676217+00:00"
   }
  },
- "updated_at": "2026-12-10T20:55:47+00:00"
+ "updated_at": "2026-12-10T21:01:04+00:00"
 }
