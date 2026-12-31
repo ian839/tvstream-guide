@@ -2,23 +2,23 @@
  "feeds": {
   "events/appletv.json": {
    "count": 0,
-   "updated_at": "2026-12-31T02:40:32.304754+00:00"
+   "updated_at": "2026-12-31T02:45:40.022270+00:00"
   },
   "events/disneyplus.json": {
    "count": 195,
    "updated_at": "2026-12-30T06:30:05.587637+00:00"
   },
   "events/espn.json": {
-   "count": 27,
-   "updated_at": "2026-12-31T02:40:34.017215+00:00"
+   "count": 26,
+   "updated_at": "2026-12-31T02:45:42.478508+00:00"
   },
   "events/fox.json": {
    "count": 14,
-   "updated_at": "2026-12-31T02:40:34.892569+00:00"
+   "updated_at": "2026-12-31T02:45:44.862759+00:00"
   },
   "events/max.json": {
    "count": 28,
-   "updated_at": "2026-12-31T02:40:32.529925+00:00"
+   "updated_at": "2026-12-31T02:45:40.998390+00:00"
   },
   "events/nowtv.json": {
    "count": 0,
@@ -30,40 +30,40 @@
   },
   "events/primevideo.json": {
    "count": 9,
-   "updated_at": "2026-12-31T02:40:30.549082+00:00"
+   "updated_at": "2026-12-31T02:45:39.839660+00:00"
   },
   "events/skyshow.json": {
    "count": 18,
-   "updated_at": "2026-12-31T02:40:29.615041+00:00"
+   "updated_at": "2026-12-31T02:45:38.814099+00:00"
   },
   "events/tod.json": {
    "count": 6,
-   "updated_at": "2026-12-31T02:40:28.605017+00:00"
+   "updated_at": "2026-12-31T02:45:37.833812+00:00"
   },
   "events/usanetwork.json": {
    "count": 0,
-   "updated_at": "2026-12-31T02:40:33.045751+00:00"
+   "updated_at": "2026-12-31T02:45:41.527246+00:00"
   },
   "fixtures/broadcasters.json": {
    "count": 1067,
-   "updated_at": "2026-12-31T02:40:36.234708+00:00"
+   "updated_at": "2026-12-31T02:45:55.786080+00:00"
   },
   "hub_guide/espn_channel_guide.json": {
    "count": null,
-   "updated_at": "2026-12-31T02:40:35.882630+00:00"
+   "updated_at": "2026-12-31T02:45:47.363508+00:00"
   },
   "hub_guide/espn_channel_now.json": {
    "count": null,
-   "updated_at": "2026-12-31T02:40:36.143242+00:00"
+   "updated_at": "2026-12-31T02:45:51.035456+00:00"
   },
   "hub_guide/fox_channel_guide.json": {
    "count": null,
-   "updated_at": "2026-12-31T02:40:35.887246+00:00"
+   "updated_at": "2026-12-31T02:45:48.876319+00:00"
   },
   "hub_guide/nowtv_uhd_guide.json": {
    "count": null,
-   "updated_at": "2026-12-31T02:14:30.764697+00:00"
+   "updated_at": "2026-12-31T02:45:50.779406+00:00"
   }
  },
- "updated_at": "2026-12-31T02:40:28+00:00"
+ "updated_at": "2026-12-31T02:45:37+00:00"
 }
